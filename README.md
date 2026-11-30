@@ -18,7 +18,7 @@ Covid closed stadiums, then let crowds back in stages, so the same teams played 
 
 ![Home advantage by crowd size](results/fig_dose.png)
 
-*Estimated home advantage by recorded gate, 29 leagues, May 2020 to June 2021 (normal = 100). Orange: estimated from results, with 95% intervals. Blue: implied by prices (no interval drawn, but not free of estimation error). Bands above 100 fans are imprecise. The embedded title overstates the finding. The intended title, "Home advantage was lower without crowds. Differences between crowd sizes remain uncertain", awaits a regenerated chart.*
+*Estimated home advantage by recorded gate, 29 leagues, May 2020 to June 2021 (normal = 100). Orange: estimated from results, with 95% intervals. Blue: implied by prices (no interval drawn, but not free of estimation error). Bands above 100 fans are imprecise. The closed-door point here (48) differs from the 52 in finding 1 because the sample, crowd definition and model differ.*
 
 ## Method in brief
 

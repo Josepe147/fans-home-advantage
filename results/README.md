@@ -6,6 +6,6 @@
 | `fig_dose.png` | Home advantage by crowd size, 29 leagues, May 2020 to June 2021 | `pipeline/dose.py` then `pipeline/dose_chart.py`, copied from `pipeline/work/` |
 | `fig_learning.png` | The market's priced home advantage month by month, against a learner that sees only earlier results | `pipeline/market_path.py`, copied from `pipeline/work/` |
 
-Both figures are unchanged from the 17 November 2026 run. The embedded title of `fig_dose.png` ("Any crowd brought home advantage back") is worded more strongly than the intervals support. The captions in the README and findings qualify it, and regenerating it with a revised title is deferred. Learner values in `fig_learning.png` are evaluated at mid-month, and its market line includes all prices on each match date.
+`fig_learning.png` is unchanged from the 17 November 2026 run. `fig_dose.png` was redrawn on 30 November 2026 from the same saved results, with a more cautious title. Learner values in `fig_learning.png` are evaluated at mid-month, and its market line includes all prices on each match date.
 
 The earlier base-model time chart and the 11-page PDF write-up are no longer part of the current results. Both remain in the repository's Git history. The reasons are in [`../notes/RESEARCH_LOG.md`](../notes/RESEARCH_LOG.md).

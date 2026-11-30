@@ -176,7 +176,7 @@ Shapes compared by leave-one-league-out log score against "crowd size makes no d
 - **Market:** crowd matches were priced at about 0.78 of normal against an estimated 0.97, about 1.4 standard errors. Not established.
 - **What it does not show:** that crowd size or noise is irrelevant. Small 2020/21 crowds were home supporters only. The result is about presence and recorded gate, not loudness.
 
-The chart `results/fig_dose.png` shows this table. Its embedded title ("Any crowd brought home advantage back") is stronger than the intervals support. Regenerating it with a more cautious title is deferred.
+The chart `results/fig_dose.png` shows this table. It was redrawn on 30 November 2026 with a more cautious title. The data are unchanged.
 
 ### Result 4. Gate size within a club in normal seasons
 
